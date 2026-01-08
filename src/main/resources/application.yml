@@ -1,0 +1,15 @@
+spring:
+ application:
+  name: springbootyml
+ 
+ datasource:
+  url: jdbc:postgresql://localhost:5433/emailsending
+  username: postgres
+  password: Suyash@123
+
+management:
+ endpoints:
+  web:
+   exposure:
+    include: "*"
+          
